@@ -21,6 +21,7 @@
   padding: 0;
   box-sizing: border-box;
   font-weight: 400;
+  scroll-behavior: smooth;
 }
 
 button:hover {
@@ -70,6 +71,7 @@ header h2 {
   font-size: 1.6rem; 
   padding-left: 1.5rem;
   padding: 0.2rem 0rem 0.2rem 2rem;
+  cursor: pointer;
 }
 
 /* ====HOME SECTION=== */
@@ -84,6 +86,8 @@ header h2 {
   padding: 0 3rem;
   align-items: center;
 }
+/* --Home Left Data-- */
+
 .home-left-container {
   display: flex;
   flex-direction: column;
@@ -94,6 +98,14 @@ header h2 {
 }
 .home-data {
   display: flex;
+}
+.welcome-title {
+  font-size: 2.5rem;
+  font-weight: 530;
+}
+.welcome-title span{
+  font-weight: 600;
+  color: var(--accent-color);
 }
 .home-button-contact {
   display: inline-block;
@@ -110,6 +122,8 @@ header h2 {
 .home-social-icon {
   font-size: 1.5rem;
 }
+/* --Home Img-- */
+
 .home-img {
   width: 100%;
   max-width: 500px;
@@ -121,11 +135,63 @@ header h2 {
   object-fit: cover;
   display: block;
 }
-.welcome-title {
-  font-size: 2.5rem;
-  font-weight: 530;
-}
-.welcome-title span{
-  font-weight: 600;
+
+.title-section {
+  font-size:4rem;
+  text-align: center;
   color: var(--accent-color);
+}
+
+
+/* ====ABOUT ME=== */
+
+
+.about-me {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 10rem;
+}
+
+/* --About Text-- */
+.about-text-container {
+  display: flex;
+}
+.about-text {
+  font-size: 1rem;
+  padding: 0rem 3rem;
+}
+
+/* --Skills-- */
+.skills-container {
+  display: flex;
+  flex-direction: column;
+}
+.skills-main-title {
+  font-size: 2rem;
+  letter-spacing: 0.3rem;
+  text-align: center;
+}
+.skills-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 9.3rem;
+  height: 10rem;
+  border-radius: 0.6rem;
+  background-color: var(--bg-card);
+}
+.skill-title {
+  font-size: 1.5rem;
+}
+.skill-icon {
+  font-size: 6rem;
 }
