@@ -157,10 +157,11 @@ header h2 {
 /* --About Text-- */
 .about-text-container {
   display: flex;
+  flex-direction: column;
 }
 .about-text {
   font-size: 1rem;
-  padding: 0rem 3rem;
+  padding: 0.3rem 3rem;
 }
 
 /* --Skills-- */
