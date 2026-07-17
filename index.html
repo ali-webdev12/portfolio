@@ -23,16 +23,16 @@
     <header>
         <h2>Ali</h2>
         <nav class="nav-menu">
-            <a class="nav-item" href="#">Home</a>
+            <a class="nav-item" href="#home">Home</a>
             <a class="nav-item" href="#about-me">About</a>
-            <a class="nav-item" href="#">Project</a>
-            <a class="nav-item" href="#">Contact</a>
+            <a class="nav-item" href="#project">Project</a>
+            <a class="nav-item" href="#contact">Contact</a>
         </nav>
     </header>
 
     <main>
         <!-- ===HIME=== -->
-        <section class="home-section">
+        <section class="home-section" id="home">
             <div class="home-left-container">
                 <div class="home-data">
                     <h1 class="welcome-title">
@@ -40,9 +40,8 @@
                         i'am <span id="name-color">Ali Wathiq</span>
                         <br>Full Stack Developer
                     </h1>
-                
                 </div>
-                <a class="home-button-contact" href="">Contact</a>
+                <a class="home-button-contact" href="#contact">Contact</a>
                 <div class="home-social-icons-container">
                     <a class="home-social-icon" href="https://www.linkedin.com/in/ali-wathiq-a8685b36b/"><i class="fa-brands fa-linkedin-in"></i></a>
                     <a class="home-social-icon" href="https://www.instagram.com/ali.webdev12/"><i class="fa-brands fa-instagram"></i></a>
@@ -56,46 +55,88 @@
             </div>
         </section>
         <!-- ===ABOUT ME=== -->
-        <h2 class="about-title-section">About Me</h2>
-        <hr class="about-line">
         <section class="about-me" id="about-me">
-            
-            <div class="about-text-container">
-                <p class="about-text">
-                    I'm Ali. I’m a passionate Full Stack Developer and an Independent Game Developer who is constantly obsessed with self-improvement and learning. 
-                </p>
-                <p class="about-text">When I'm not crafting web experiences, I design games and share my journey on my YouTube channel, where I teach game development using the Godot engine.</p>
-            </div>
-            <div class="skills-container">
-                <div class="skills-list">
-                    <div class="skill-card">
-                        <p class="skill-title">JavaScript</p>
-                        <div class="skill-icon"><i class="fa-brands fa-square-js"></i></div>
-                    </div>
-                    <div class="skill-card">
-                        <p class="skill-title">HTML</p>
-                        <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
-                    </div>
-                    <div class="skill-card">
-                        <p class="skill-title">CSS</p>
-                        <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
-                    </div>
-                    <div class="skill-card">
-                        <p class="skill-title">Python</p>
-                        <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <h2 class="about-title-section">About Me</h2>
+            <hr class="about-line">
+            <div class="about-content">
+                <div class="about-text-container">
+                    <p class="about-text">
+                        I'm Ali. I’m a passionate Full Stack Developer and an Independent Game Developer who is constantly obsessed with self-improvement and learning. 
+                    </p>
+                    <p class="about-text">When I'm not crafting web experiences, I design games and share my journey on my YouTube channel, where I teach game development using the Godot engine.</p>
+                </div>
+                <div class="skills-container">
+                    <div class="skills-list">
+                        <div class="skill-card">
+                            <p class="skill-title">JavaScript</p>
+                            <div class="skill-icon"><i class="fa-brands fa-square-js"></i></div>
+                        </div>
+                        <div class="skill-card">
+                            <p class="skill-title">HTML</p>
+                            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                        </div>
+                        <div class="skill-card">
+                            <p class="skill-title">CSS</p>
+                            <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                        </div>
+                        <div class="skill-card">
+                            <p class="skill-title">Python</p>
+                            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- <section projects>
-            <h1 class="title-section">Project</h1>
+        <section class="project" id="project">
+            <h2 class="project-title-section">Project</h2>
+            <hr class="about-line">
+            <div class="projects-list">
+                <div class="project-card">
+                    <div class="project-img"><img src="Media/Card-Calculate.webp" alt=""></div>
+                    <h3 class="project-title-card">Calculator</h3>
+                    <p class="project-para-card">A web-based calculator featuring a custom layout, standard math operations, responsive user interface.</p>
+                    <hr class="project-line-card">
+                    <div class="project-list-links">
+                        <a class="project-link" target="_blank" href="https://ali-webdev12.github.io/Calculator/"><i class="fa-solid fa-link"></i> link</a>
+                        <a class="project-source-code" target="_blank" href="https://github.com/ali-webdev12/Calculator"><i class="fa-brands fa-github"></i>  Source Code</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img"><img  src="Media/card-lab.webp" alt=""></div>
+                    <h3 class="project-title-card">Website for Lap</h3>
+                    <p class="project-para-card">A landing page for a medical laboratory, designed to showcase services, pricing, and contact information cleanly.</p>
+                    <hr class="project-line-card">
+                    <div class="project-list-links">
+                        <a class="project-link" target="_blank" href="https://atlas-lab-9n8.pages.dev/"><i class="fa-solid fa-link"></i> link</a>
+                        <a class="project-link" target="_blank" href="https://github.com/ali-webdev12/atlas-lab"><i class="fa-brands fa-github"></i>  Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        </section> -->
-
-        <!-- <section contact>
-            <h1 class="title-section">Contact</h1>
-        </section> -->
+        <section class="contact" id="contact">
+            <h1 class="title-section-contact">Contact</h1>
+            <hr class="about-line">
+            <div class="container-contact">
+                <div class="contact-card-soical">
+                    <a class="social-icon-contact" href="https://www.linkedin.com/in/ali-wathiq-a8685b36b/"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <p>Ali Wathiq</p>
+                </div>
+                <div class="contact-card-soical">
+                    <a class="social-icon-contact" href="https://www.instagram.com/ali.webdev12/"><i class="fa-brands fa-instagram"></i></a>
+                    <p>ali.webdev12</p>
+                </div>
+                <div class="contact-card-soical">
+                    <a class="social-icon-contact" href="https://github.com/ali-webdev12"><i class="fa-brands fa-github"></i></a>
+                    <p>ali-webdev12</p>
+                </div>
+                <div class="contact-card-soical">
+                    <a class="social-icon-contact" href="https://www.youtube.com/channel/UC5nMFcv2kXyW2zc5jvKOUGw"><i class="fa-brands fa-youtube"></i></a>
+                    <p>@DRND_DEV</p>
+                </div>
+            </div>
+        </section>
 
     </main>
 
