@@ -6,12 +6,16 @@
 
   /* الخلفية الأساسية للموقع (الداكنة جداً) */
   --bg-main: #00171f;
+  --bg-hover-main: #001b24;
 
   /* خلفية الأقسام والكروت (الأزرق الداكن) */
   --bg-card: #003459;
 
   /* لون العناصر التفاعلية والأزرار (الأزرق المضيء) */
   --accent-color: #00a8e8;
+
+  --border-white: #fbfdff38;
+  --border-white-hover: #fbfdff18;
 }
 
 * {
@@ -164,7 +168,7 @@ section {
   gap: 2rem;
   margin-bottom: 5rem;
 }
-.about-content{
+.about-content {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -202,7 +206,7 @@ section {
   width: 8rem;
   height: 8rem;
   border-radius: 0.45rem;
-  background: linear-gradient(90deg, #003a64,#002c4b);
+  background: linear-gradient(90deg, #003a64, #002c4b);
   transition: all 0.5s ease-out;
 }
 .skill-card:hover {
@@ -242,7 +246,7 @@ section {
   gap: 0.5rem;
   flex-direction: column;
   justify-content: space-between;
-  background: linear-gradient(-135deg, #011c24,#01151b);
+  background: linear-gradient(-135deg, #011c24, #01151b);
   width: 30rem;
   border-radius: 1rem;
   padding: 1rem;
@@ -250,7 +254,7 @@ section {
   transition: all 1s ease-out;
 }
 .project-card:hover {
-  background: linear-gradient(-135deg, #01212b,#011116);
+  background: linear-gradient(-135deg, #01212b, #011116);
   border-color: #054153;
 }
 .project-img {
@@ -304,44 +308,87 @@ section {
   display: flex;
   justify-content: center;
   flex-direction: column;
-  padding: 0 2rem;
+  padding: 0 1.5rem;
   margin-bottom: 5rem; /*  مؤقت  */
 }
 
-.title-section-contact{
+.title-section-contact {
   margin-top: 6rem;
   font-size: 3rem;
   font-weight: 600;
   color: var(--accent-color);
   margin-bottom: 1rem;
 }
-.container-contact{
-  display: grid;
-  width: 30%;
-  grid-template-columns: 1fr 1fr;
+
+.container-contact {
+  display: flex;
+  flex-direction: row;
+  gap:10rem;
   justify-content: center;
-  align-items: center;
-  gap: 1rem;
 }
+/* --Contact Card Soical */
 .contact-card-soical {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  border-radius: 1rem;
-  border: #ffffff10 2px solid;
-  background-color: var(--bg-main);
-  width: 25vh;
-  height: 25vh;
+  border-radius: 0.4rem;
+  border: var(--border-white) 1.5px solid;
+  width: 20vh;
+  height: 20vh;
   transition: all 0.5s ease;
 }
 .contact-card-soical:hover {
+  border-color: var(--border-white-hover);
   filter: brightness(1.15);
   transform: scale(1.05);
 }
+.grid-icon-contact {
+  display: grid;
+  width: 25%;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
 .container-contact p {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
+  margin: 0.1rem;
+  font-weight: 400;
 }
 .social-icon-contact {
-  font-size: 3rem;
+  font-size: 4rem;
+}
+
+/* --Form Contact */
+
+.form-contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30%;
+}
+
+.form-contact * {
+  outline: none;
+  border: 1.3px var(--border-white) solid;
+  background-color: var(--bg-main);
+  font-size: 1.2rem;
+  font-weight: 440;
+  height: 3rem;
+  border-radius: 0.3rem;
+  padding: 0.4rem;
+  transition: all 0.3s ease;
+}
+.form-contact *:hover {
+  border-color: var(--border-white-hover);
+  background-color: var(--bg-hover-main);
+}
+.textarea-contact {
+  resize: vertical;
+  height: 5rem;
+}
+.input-submit-contact {
+  width: 55%;
+  align-self: self-start;
 }
