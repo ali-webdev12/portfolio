@@ -20,12 +20,13 @@
 
 * {
   color: white;
-  font-family: "Poppins", "Cairo", sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-weight: 350;
-  scroll-behavior: smooth;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 button:hover {
@@ -49,17 +50,33 @@ a:active {
   filter: brightness(0.5);
 }
 
+section {
+  scroll-margin-top: 5rem;
+}
+html, body{
+  overflow-x: hidden;
+  width: 100%;
+}
+html {
+  scroll-behavior: smooth;
+}
 body {
   background-color: var(--bg-main);
   color: var(--text-primary);
+  font-family: "Poppins", "Cairo", sans-serif;
+  font-weight: 300;
 }
+
+/* @media (max-width: 768px) {
+} */
+/* ==== Header === */
 
 header {
   background-color: var(--bg-main);
   width: 100%;
   position: fixed;
   top: 0;
-  display: flex;
+  display: flex ;
   justify-content: space-between;
   z-index: 100;
 }
@@ -80,8 +97,18 @@ header h2 {
   cursor: pointer;
 }
 
-section {
-  scroll-margin-top: 5rem;
+@media (max-width: 768px) {
+  .nav-menu {
+    gap: .6rem;
+    padding: 0.2 1rem;
+  }
+  .nav-item {
+    font-size: 1.2rem;
+  }
+  header h2 {
+    font-size: 1.5rem;
+    padding-left: 1.1rem;
+  }
 }
 
 /* ====HOME SECTION=== */
@@ -147,6 +174,15 @@ section {
   object-fit: cover;
   display: block;
 }
+
+/* @media (max-width: 768px) {
+  .home-section {
+  }
+  .home-left-container {
+  }
+  .home-img {
+  }
+} */
 
 /* ====ABOUT ME=== */
 .about-title-section {
@@ -392,3 +428,4 @@ section {
   width: 55%;
   align-self: self-start;
 }
+
